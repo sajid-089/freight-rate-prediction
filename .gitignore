@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private datasets and intermediate files
+/data/
+
+# Model artifacts
+/models/
+*.joblib
+*.pkl
+*.cbm
+*.model
+
+# Generated analysis and evaluation outputs
+/outputs/
+/scorer_results/
+
+# Private prediction files
+/validation_predictions.csv
+/december_predictions.csv
+
+# Private assessment materials
+/freight-rate-ml-assessment-1-.pdf
+/spotter_code_review.zip
+/score.py
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Root-level temporary EDA charts
+/distance_vs_rate.png
+/equipment_vs_rate.png
+/target_distribution.png
