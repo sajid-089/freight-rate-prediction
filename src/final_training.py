@@ -34,23 +34,25 @@ VALIDATION_FILE = FEATURE_DIR / "validation_features.csv"
 DECEMBER_FILE = FEATURE_DIR / "december_features.csv"
 
 VALIDATION_TEMPLATE = (
-    DATA_DIR / "validation-predictions-template.csv"
+    DATA_DIR / "validation_predictions_template.csv"
 )
 
 DECEMBER_INPUT = (
-    DATA_DIR / "december-chart-inputs.csv"
+    DATA_DIR / "december_chart_inputs.csv"
 )
 
 MODEL_PATH = (
     MODEL_DIR / "final_lightgbm_log_model.joblib"
 )
 
+PREDICTIONS_DIR = ROOT_DIR / "predictions"
+
 VALIDATION_OUTPUT = (
-    ROOT_DIR / "validation_predictions.csv"
+    PREDICTIONS_DIR / "validation_predictions.csv"
 )
 
 DECEMBER_OUTPUT = (
-    ROOT_DIR / "december_predictions.csv"
+    PREDICTIONS_DIR / "december_predictions.csv"
 )
 
 METADATA_OUTPUT = (
@@ -677,6 +679,8 @@ def save_predictions(
     # --------------------------------------------------------
     # SAVE FILES
     # --------------------------------------------------------
+
+    PREDICTIONS_DIR.mkdir(parents=True, exist_ok=True)
 
     validation_output.to_csv(
         VALIDATION_OUTPUT,
